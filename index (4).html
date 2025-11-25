@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalendarz Adwentowy z Klockami Kwiatowymi™</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #f8fafc;
+        }
+        .gradient-bg { 
+            background: linear-gradient(135deg, #1a2f6f 0%, #4a044e 100%); 
+        }
+        .product-image { 
+            transition: transform 0.3s ease; 
+        }
+        .product-image:hover { 
+            transform: scale(1.05); 
+        }
+        .countdown-badge { 
+            background: linear-gradient(45deg, #ff6b6b, #ff8e53); 
+        }
+        .sale-badge { 
+            background: linear-gradient(45deg, #ff4757, #ff3838); 
+        }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .review-card {
+            transition: transform 0.3s ease;
+        }
+        .review-card:hover {
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-8">
+                    <h1 class="text-2xl font-bold text-gray-800">FloralBlocks</h1>
+                    <nav class="hidden md:flex space-x-6">
+                        <a href="#" class="text-gray-600 hover:text-red-600 transition font-medium">Strona Główna</a>
+                        <a href="#" class="text-gray-600 hover:text-red-600 transition font-medium">Kup Teraz</a>
+                        <a href="#" class="text-gray-600 hover:text-red-600 transition font-medium">O Nas</a>
+                        <a href="#" class="text-gray-600 hover:text-red-600 transition font-medium">FAQ</a>
+                        <a href="#" class="text-gray-600 hover:text-red-600 transition font-medium">Kontakt</a>
+                    </nav>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-600 hover:text-red-600 transition">
+                        <i class="fas fa-search text-lg"></i>
+                    </button>
+                    <button class="text-gray-600 hover:text-red-600 transition relative">
+                        <i class="fas fa-shopping-cart text-lg"></i>
+                        <span class="absolute -top-2 -right-2 bg-red-600 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 text-center">
+            <span class="countdown-badge px-6 py-3 rounded-full text-sm font-semibold mb-6 inline-block shadow-lg">
+                🎄 Specjalna Oferta Świąteczna 🎄
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">Kalendarz Adwentowy z Klockami Kwiatowymi™</h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">NOWOŚĆ: Tegoroczne <strong class="text-yellow-300">Niezapomniane</strong> Doświadczenie Oczekiwania na Święta</p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 mb-8">
+                <span class="text-3xl md:text-4xl font-bold">$31.86</span>
+                <span class="text-xl md:text-2xl line-through opacity-70">$63.72</span>
+                <span class="sale-badge px-4 py-2 rounded-full text-sm font-bold shadow-lg">50% zniżki | Oszczędź $31.86</span>
+            </div>
+            <button class="bg-red-600 hover:bg-red-700 text-white px-12 py-4 rounded-lg font-semibold text-lg transition duration-300 transform hover:scale-105 shadow-lg">
+                <i class="fas fa-shopping-cart mr-2"></i>Dodaj do Koszyka
+            </button>
+        </div>
+    </section>
+
+    <!-- Product Details -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Product Image -->
+                <div class="relative">
+                    <div class="bg-gray-100 rounded-2xl p-8 product-image shadow-lg">
+                        <div class="bg-gradient-to-br from-green-100 to-blue-100 rounded-xl h-80 md:h-96 flex items-center justify-center shadow-inner">
+                            <div class="text-center">
+                                <div class="w-32 h-32 bg-gradient-to-r from-red-400 to-pink-400 rounded-full mx-auto mb-4 flex items-center justify-center shadow-lg">
+                                    <span class="text-white text-3xl font-bold">25</span>
+                                </div>
+                                <p class="text-gray-600 font-medium">Klocki Kalendarza Adwentowego</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4 mt-6 justify-center">
+                        <div class="w-16 h-16 bg-gradient-to-r from-red-300 to-pink-300 rounded-lg cursor-pointer border-2 border-transparent hover:border-red-400 transition shadow"></div>
+                        <div class="w-16 h-16 bg-gradient-to-r from-green-300 to-blue-300 rounded-lg cursor-pointer border-2 border-transparent hover:border-green-400 transition shadow"></div>
+                        <div class="w-16 h-16 bg-gradient-to-r from-purple-300 to-indigo-300 rounded-lg cursor-pointer border-2 border-transparent hover:border-purple-400 transition shadow"></div>
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-3">
+                        <div class="flex text-yellow-400 text-lg">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-gray-600 font-medium">4.8 | 438 Klientów</span>
+                    </div>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Kalendarz Adwentowy z Klockami Kwiatowymi™</h2>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <span class="text-3xl font-bold text-red-600">$31.86</span>
+                            <span class="text-xl text-gray-500 line-through">$63.72</span>
+                            <span class="bg-red-100 text-red-600 px-4 py-2 rounded-full text-sm font-semibold">Oszczędź 50%</span>
+                        </div>
+                        <p class="text-red-600 font-semibold text-lg">🚨 Mały zapas: pozostało 7 sztuk</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <label class="block text-gray-700 font-semibold text-lg">Ilość:</label>
+                        <div class="flex items-center space-x-6">
+                            <div class="flex border-2 border-gray-300 rounded-lg overflow-hidden">
+                                <button class="px-4 py-3 text-gray-600 hover:bg-gray-100 transition font-bold text-lg">-</button>
+                                <input type="number" value="1" class="w-20 text-center border-x-2 border-gray-300 py-3 font-bold text-lg">
+                                <button class="px-4 py-3 text-gray-600 hover:bg-gray-100 transition font-bold text-lg">+</button>
+                            </div>
+                            <span class="text-gray-700 font-semibold text-lg">Suma częściowa: $31.86</span>
+                        </div>
+                    </div>
+
+                    <button class="w-full bg-red-600 hover:bg-red-700 text-white py-4 rounded-lg font-semibold text-lg transition duration-300 shadow-lg transform hover:scale-105">
+                        <i class="fas fa-shopping-cart mr-2"></i>Dodaj do Koszyka
+                    </button>
+
+                    <div class="text-center text-gray-600">
+                        <p class="font-medium">Sarah i 438 osób kupiło</p>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <i class="fas fa-shield-alt text-green-600 text-2xl mb-3"></i>
+                            <p class="text-sm font-semibold">Bezpieczna Płatność</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <i class="fas fa-shipping-fast text-blue-600 text-2xl mb-3"></i>
+                            <p class="text-sm font-semibold">Darmowa Dostawa</p>
+                        </div>
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <i class="fas fa-rocket text-purple-600 text-2xl mb-3"></i>
+                            <p class="text-sm font-semibold">Szybka Dostawa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Dlaczego Pokochasz Nasz Produkt</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-red-500 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-palette text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-800">Kreatywna Zabawa</h3>
+                    <p class="text-gray-600 leading-relaxed">Zaangażuj się w artystyczne budowanie i twórz piękne kompozycje kwiatowe każdego dnia adwentu</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-heart text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-800">Więzi Rodzinne</h3>
+                    <p class="text-gray-600 leading-relaxed">Twórzcie wspólnie niezapomniane wspomnienia i wzmacniajcie rodzinne więzi podczas świątecznego oczekiwania</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-purple-500 to-indigo-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gem text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-800">Wysoka Jakość</h3>
+                    <p class="text-gray-600 leading-relaxed">Materiały premium zapewniające trwałość i bezpieczeństwo dla całej rodziny przez wiele sezonów</p>
+                </div>
+                <div class="feature-card bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-green-500 to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-gift text-white text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-4 text-gray-800">Niezapomniany Prezent</h3>
+                    <p class="text-gray-600 leading-relaxed">Idealny świąteczny prezent, który przynosi radość każdego dnia i tworzy nowe rodzinne tradycje</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 text-gray-800">Co Mówią Nasi Klienci</h2>
+            <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">Poznaj opinie rodzin, które już doświadczyły magii naszego kalendarza adwentowego</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="review-card bg-gray-50 p-8 rounded-2xl border border-gray-200">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-gradient-to-r from-purple-400 to-pink-400 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow">
+                            AK
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-800">Anna K.</h4>
+                            <p class="text-gray-600 text-sm">Warszawa</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 text-lg mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">Ten kalendarz adwentowy całkowicie odmienił nasze święta! Moje dzieci nie mogą się doczekać codziennej niespodzianki. Jakość jest niesamowita i stało się to naszą nową rodzinną tradycją.</p>
+                </div>
+                
+                <div class="review-card bg-gray-50 p-8 rounded-2xl border border-gray-200">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-gradient-to-r from-blue-400 to-teal-400 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow">
+                            JK
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-800">Jan Kowalski</h4>
+                            <p class="text-gray-600 text-sm">Kraków</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 text-lg mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">Niesamowita jakość i mnóstwo zabawy! Kwiatowe wzory są piękne, a codzienne niespodzianki utrzymują zaangażowanie wszystkich przez cały grudzień. Polecam każdemu!</p>
+                </div>
+                
+                <div class="review-card bg-gray-50 p-8 rounded-2xl border border-gray-200">
+                    <div class="flex items-center mb-6">
+                        <div class="w-14 h-14 bg-gradient-to-r from-green-400 to-blue-400 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 shadow">
+                            EN
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-800">Ewa Nowak</h4>
+                            <p class="text-gray-600 text-sm">Wrocław</p>
+                        </div>
+                    </div>
+                    <div class="flex text-yellow-400 text-lg mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">Najlepszy zakup świąteczny w życiu! Klocki są wysokiej jakości, a motyw kwiatowy jest wyjątkowy. Moja rodzina uwielbia naszą nową świąteczną tradycję. Warto każdej złotówki!</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <button class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105 shadow-lg">
+                    Zobacz Wszystkie Opinie <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">FloralBlocks</h3>
+                    <p class="text-gray-400 leading-relaxed">Tworzymy niezapomniane doświadczenia świąteczne poprzez kreatywne klocki budowlane, które łączą pokolenia i tworzą piękne wspomnienia.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">SKLEP</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition font-medium">Strona Główna</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">Kup Teraz</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">O Nas</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">INFORMACJE</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition font-medium">Polityka Prywatności</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">Polityka Zwrotów</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">Polityka Dostawy</a></li>
+                        <li><a href="#" class="hover:text-white transition font-medium">Warunki Korzystania</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">KONTAKT</h4>
+                    <div class="space-y-3 text-gray-400">
+                        <p class="flex items-center"><i class="fas fa-phone mr-3 text-red-500"></i>+48 123 456 789</p>
+                        <p class="flex items-center"><i class="fas fa-envelope mr-3 text-red-500"></i>kontakt@floralblocks.pl</p>
+                    </div>
+                    <div class="mt-6">
+                        <h5 class="font-bold mb-3">Newsletter</h5>
+                        <div class="flex">
+                            <input type="email" placeholder="Twój email" class="px-4 py-3 bg-gray-700 text-white rounded-l-lg focus:outline-none w-full focus:ring-2 focus:ring-red-500">
+                            <button class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-r-lg transition font-semibold">
+                                Subskrybuj
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p class="mb-4">© 2025, FloralBlocks | Wspierane przez Atlas</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="hover:text-white transition text-xl"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-white transition text-xl"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition text-xl"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="hover:text-white transition text-xl"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple quantity counter
+        document.addEventListener('DOMContentLoaded', function() {
+            const minusBtn = document.querySelector('button:first-of-type');
+            const plusBtn = document.querySelector('button:last-of-type');
+            const quantityInput = document.querySelector('input[type="number"]');
+            const subtotalElement = document.querySelector('.text-gray-700:last-of-type');
+            
+            const price = 31.86;
+            
+            function updateSubtotal() {
+                const quantity = parseInt(quantityInput.value);
+                const subtotal = (price * quantity).toFixed(2);
+                subtotalElement.textContent = `Suma częściowa: $${subtotal}`;
+            }
+            
+            minusBtn.addEventListener('click', function() {
+                if (parseInt(quantityInput.value) > 1) {
+                    quantityInput.value = parseInt(quantityInput.value) - 1;
+                    updateSubtotal();
+                }
+            });
+            
+            plusBtn.addEventListener('click', function() {
+                quantityInput.value = parseInt(quantityInput.value) + 1;
+                updateSubtotal();
+            });
+            
+            quantityInput.addEventListener('change', updateSubtotal);
+        });
+    </script>
+</body>
+</html>
